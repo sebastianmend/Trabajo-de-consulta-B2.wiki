@@ -63,30 +63,24 @@ Primeramente debemos conocer significado, un Framework en Scala es una colecció
 
 ***
 
-*  **Desventajas**
+*  **Operadores**
 
 Los operadores reactivos en Scala son herramientas que permiten la programación reativa, es decir, la creación de aplicaciones que responden a eventos y cambios en tiempo real. Algunos operadores reactivos en Scala incluyen:
+map: Transforma cada elemento de una colección en otro elemento.
 
-* map: Transforma cada elemento de una colección en otro elemento.
+* flatMap: Aplica una función a cada elemento de una colección y devuelve una nueva colección con los resultados.
 
-flatMap: Aplica una función a cada elemento de una colección y devuelve una nueva colección con los resultados.
+* filter: Selecciona los elementos de una colección que cumplen una condición.
 
-filter: Selecciona los elementos de una colección que cumplen una condición
-[3](https://www.genbeta.com/desarrollo/introduccion-play-framework-2-parte-i-scala)
-.
-reduce: Aplica una función a cada par de elementos de una colección y devuelve un valor final
-[3](https://www.genbeta.com/desarrollo/introduccion-play-framework-2-parte-i-scala)
-.
-foreach: Ejecuta una acción sobre cada elemento de una colección
-[3](https://www.genbeta.com/desarrollo/introduccion-play-framework-2-parte-i-scala)
-.
-fold: Aplica una función a cada elemento de una colección y devuelve un valor final
-[3](https://www.genbeta.com/desarrollo/introduccion-play-framework-2-parte-i-scala)
-.
-scan: Aplica una función a cada elemento de una colección y devuelve una nueva colección con los resultados
-[3](https://www.genbeta.com/desarrollo/introduccion-play-framework-2-parte-i-scala)
-.
-groupBy: Agrupa los elementos de una colección según una función de agrupación
+* reduce: Aplica una función a cada par de elementos de una colección y devuelve un valor final.
+
+* foreach: Ejecuta una acción sobre cada elemento de una colección.
+
+* fold: Aplica una función a cada elemento de una colección y devuelve un valor final.
+
+* scan: Aplica una función a cada elemento de una colección y devuelve una nueva colección con los resultados.
+
+* groupBy: Agrupa los elementos de una colección según una función de agrupación
 
 
 
