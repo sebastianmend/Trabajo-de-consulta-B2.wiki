@@ -68,19 +68,26 @@ Primeramente debemos conocer significado, un Framework en Scala es una colecció
 Los operadores reactivos en Scala son herramientas que permiten la programación reativa, es decir, la creación de aplicaciones que responden a eventos y cambios en tiempo real. Algunos operadores reactivos en Scala incluyen:
 map: Transforma cada elemento de una colección en otro elemento.
 
-* flatMap: Aplica una función a cada elemento de una colección y devuelve una nueva colección con los resultados.
+* Create: genera un flujo de datos reactivo a partir de alguna fuente, como un array, iterable, futuro, etc.
 
-* filter: Selecciona los elementos de una colección que cumplen una condición.
+* Map: transforma cada elemento emitido por el flujo reactivo aplicando una función dada. Permite transformar los datos sobre la marcha.
 
-* reduce: Aplica una función a cada par de elementos de una colección y devuelve un valor final.
+* Filter: filtra los elementos del flujo de acuerdo a un criterio dado. Deja pasar sólo aquellos que cumplen dicho criterio.
 
-* foreach: Ejecuta una acción sobre cada elemento de una colección.
+* CombineLatest: combina múltiples flujos reactivos en uno sólo, de manera que emitirá un valor cuando cualquiera de los flujos fuentes emitan un valor.
 
-* fold: Aplica una función a cada elemento de una colección y devuelve un valor final.
+* Merge: mezcla varios flujos observables en uno sólo.
 
-* scan: Aplica una función a cada elemento de una colección y devuelve una nueva colección con los resultados.
+* Zip: combina múltiples flujos sincronizándolos, emitiendo un valor cuando cada flujo emite.
 
-* groupBy: Agrupa los elementos de una colección según una función de agrupación
+* Reduce: aplica una función reducer a cada elemento y emite sólo el valor resultante.
+
+* Take: toma sólo los primeros n elementos del flujo.
+
+* Retry: reintenta la suscripción en caso de error.
+
+* DebounceTime: emite sólo después de cierto tiempo de inactividad del productor. Útil para controlar frecuencia.
+
 
 
 
