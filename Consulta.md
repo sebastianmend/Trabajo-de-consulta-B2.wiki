@@ -29,7 +29,7 @@ El patrón Observer es un patrón de diseño de software que se utiliza en progr
 * Mejora la eficiencia: La programación reactiva se diseña de tal manera que no se desperdicien recursos, lo que mejora la eficiencia y reduce los costos de computación.
 
 
-* Simplifica la programación de aplicaciones concurrentes: La programación reactiva simplifica la creación de aplicaciones concurrentes, lo que permite a los desarrolladores manejar múltiples solicitudes simultáneamentel.
+* Simplifica la programación de aplicaciones concurrentes: La programación reactiva simplifica la creación de aplicaciones concurrentes, lo que permite a los desarrolladores manejar múltiples solicitudes simultáneamente.
 
 ***
 
